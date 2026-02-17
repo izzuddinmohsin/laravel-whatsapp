@@ -1,0 +1,52 @@
+{
+  "name": "izzuddinmohsin/laravel-whatsapp",
+  "description": "A Laravel connector for WhatsApp via Evolution API. Simple, clean, and framework-agnostic within Laravel ecosystem.",
+  "keywords": [
+    "laravel",
+    "whatsapp",
+    "evolution-api",
+    "connector",
+    "sdk"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Izzuddin Mohsin",
+      "homepage": "https://github.com/izzuddinmohsin"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/http": "^10.0|^11.0|^12.0",
+    "illuminate/events": "^10.0|^11.0|^12.0",
+    "guzzlehttp/guzzle": "^7.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0|^9.0|^10.0",
+    "pestphp/pest": "^2.0|^3.0",
+    "mockery/mockery": "^1.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "IzzuddinMohsin\\LaravelWhatsApp\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "IzzuddinMohsin\\LaravelWhatsApp\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "IzzuddinMohsin\\LaravelWhatsApp\\WhatsAppServiceProvider"
+      ],
+      "aliases": {
+        "WhatsApp": "IzzuddinMohsin\\LaravelWhatsApp\\Facades\\WhatsApp"
+      }
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
